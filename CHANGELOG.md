@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`b7a13e4`](https://github.com/stdlib-js/stdlib/commit/b7a13e47508090f5634308760d37144e9ae4520b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/beta/kurtosis` [(#17797)](https://github.com/stdlib-js/stdlib/pull/17797) _(by Poorav Rastogi)_
 -   [`11a61cd`](https://github.com/stdlib-js/stdlib/commit/11a61cdd51c8fee1af0cf92f65b2bb4ef1b4cce9) - **test:** migrate `stats/base/dists/beta/kurtosis` to ULP-based assertions [(#15180)](https://github.com/stdlib-js/stdlib/pull/15180) _(by Athan Reines)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
@@ -27,11 +28,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Harsh Yadav
 -   Philipp Burckhardt
+-   Poorav Rastogi
 
 </section>
 
